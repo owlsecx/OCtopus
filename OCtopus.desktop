@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OCtopus
+GenericName=Protocol Analyzer & Base64 Decoder
+Comment=Tactical protocol analysis, credential dissection and Base64/multi-codec decoding
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OCtopus; read -n1 -s -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OForensics;
+Keywords=OCtopus;owlsec;security;forensics;
+StartupNotify=true

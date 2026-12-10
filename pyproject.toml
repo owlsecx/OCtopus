@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "octopus-dissector"
+version = "1.0"
+description = "Tactical traffic dissector and credential hunter — multi-protocol capture, flow reconstruction, live dashboard and PCAP analysis"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-2.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["pcap", "sniffer", "credentials", "scapy", "forensics", "network", "dissector", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v2 (GPLv2)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = [
+    "scapy>=2.4",
+]
+
+[project.optional-dependencies]
+geoip = ["geoip2>=4.0"]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+octopus = "octopus.__main__:main"
+
+[tool.setuptools]
+packages = ["octopus"]

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OCtopus runtime output
+*.pcap
+*.log
+octopus.conf
+*_report.html
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
