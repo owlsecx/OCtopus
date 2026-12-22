@@ -8,7 +8,7 @@ version = "1.0"
 description = "Tactical traffic dissector and credential hunter — multi-protocol capture, flow reconstruction, live dashboard and PCAP analysis"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-2.0" }
+license = { text = "GPL-2.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["pcap", "sniffer", "credentials", "scapy", "forensics", "network", "dissector", "owlsec"]
 classifiers = [
