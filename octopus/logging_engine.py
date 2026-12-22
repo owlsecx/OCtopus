@@ -38,8 +38,8 @@ class Logger:
         while self._running or not self._queue.empty():
             try:
                 ev = self._queue.get(timeout=0.5)
-                buf.append(ev.to_dict())
-                self._logger.info(f"[{ev.tag}] {ev.src_ip}:{ev.src_port} → {ev.dst_ip}:{ev.dst_port} | {ev.data}")
+                buf.append({**ev.to_dict(), "data": {"details": "[REDACTED]"}})
+                self._logger.info(f"[{ev.tag}] {ev.src_ip}:{ev.src_port} → {ev.dst_ip}:{ev.dst_port} | [REDACTED]")
                 if len(buf) >= 20:
                     self._write_json(buf)
                     buf.clear()

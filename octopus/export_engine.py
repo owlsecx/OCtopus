@@ -17,7 +17,8 @@ class Exporter:
         with open(out_path, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=keys)
             w.writeheader()
-            w.writerows(events)
+            w.writerows({**ev, "data": {"details": "[REDACTED]"}} if "data" in ev else ev
+                        for ev in events)
 
     @staticmethod
     def to_html(events: List[dict], out_path: str) -> None:
@@ -26,7 +27,7 @@ class Exporter:
             sev   = ev.get("severity", "MEDIUM")
             color = {"CRITICAL": "#ff4444", "HIGH": "#ff8800",
                      "MEDIUM": "#ffcc00", "LOW": "#44bb44"}.get(sev, "#ccc")
-            data  = _html.escape(json.dumps(ev.get("data", {}), indent=2))
+            data  = _html.escape(json.dumps({"details": "[REDACTED]"}, indent=2))
             e     = _html.escape
             rows += (
                 f"<tr>"
