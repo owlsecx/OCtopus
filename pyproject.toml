@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "octopus-dissector"
-version = "1.0"
+version = "2.0.0"
 description = "Tactical traffic dissector and credential hunter — multi-protocol capture, flow reconstruction, live dashboard and PCAP analysis"
 readme = "README.md"
 requires-python = ">=3.8"
