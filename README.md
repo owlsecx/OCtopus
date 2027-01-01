@@ -81,7 +81,7 @@ are for afterwards, when I'm back at my desk picking a capture apart.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `OCtopus` from the
-[v1.0.1 release](https://github.com/owlsecx/OCtopus/releases/tag/v2.0.0):
+[v2.0.0 release](https://github.com/owlsecx/OCtopus/releases/tag/v2.0.0):
 
 ```bash
 chmod +x OCtopus
